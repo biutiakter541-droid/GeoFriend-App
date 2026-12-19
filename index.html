@@ -33,6 +33,48 @@ nav{position:fixed;bottom:0;left:0;right:0;background:#061722ee;backdrop-filter:
  .translator-buttons{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
  .translator-buttons button{flex:1}
 
+
+/* GeoFriend Tour Guide */
+.tour-hero{background:linear-gradient(130deg,#0b604b,#103746);border:1px solid #287b68;border-radius:18px;padding:15px;margin-top:12px}
+.tour-hero h3{margin:0 0 7px}.tour-hero p{margin:0;color:#d1e7df;font-size:12px;line-height:1.6}
+.tour-search{margin-top:12px}.tour-grid{display:grid;grid-template-columns:1fr;gap:11px;margin-top:12px}
+.tour-card{overflow:hidden;border:1px solid #31545b;border-radius:15px;background:#0b2936}
+.tour-card img{width:100%;height:155px;object-fit:cover;display:block;background:#183b46}
+.tour-card-body{padding:12px}.tour-card h4{font-size:16px;margin:8px 0 5px}.tour-card p{margin:5px 0;color:#b7c9cd;font-size:12px;line-height:1.6}
+.tour-badge{display:inline-block;background:#174c42;color:#c5f1dc;border:1px solid #347c63;border-radius:20px;padding:4px 8px;font-size:10px;margin-right:4px}
+.tour-detail{display:none;margin-top:10px;padding:12px;border-radius:12px;background:#092431;border:1px solid #35565b;color:#dce9e5;font-size:12px;line-height:1.75}
+.tour-detail.active{display:block}.tour-detail b{color:#f0d38c}.tour-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}.tour-actions .btn{flex:1;min-width:120px}
+.tour-weather{margin-top:12px;padding:12px;border-radius:13px;background:#0a2633;border:1px solid #31545b;font-size:12px;line-height:1.7}
+.tour-weather strong{color:#f0d38c}.tour-muted{color:#a9bdc3;font-size:11px}
+@media(min-width:600px){.tour-grid{grid-template-columns:1fr 1fr}.tour-card img{height:170px}}
+
+
+
+/* Screenshot-inspired bright Tour Guide theme; other GeoFriend sections stay unchanged. */
+#tourGuide{background:#f1f3ff!important;color:#17202b!important;border:0!important;border-radius:26px!important;padding:18px!important;box-shadow:0 8px 28px rgba(12,32,70,.08)}
+#tourGuide .sectiontitle h3{color:#17202b!important;font-size:20px}
+#tourGuide .sectiontitle small{color:#5366c8!important}
+#tourGuide .tour-hero{background:linear-gradient(120deg,#10a9df,#4d3de0)!important;border:0!important;border-radius:23px!important;padding:20px!important;box-shadow:0 8px 22px rgba(31,91,210,.16)}
+#tourGuide .tour-hero h3{color:#fff!important;font-size:20px}
+#tourGuide .tour-hero p,#tourGuide .tour-muted{color:#eef7ff!important}
+#tourGuide .tour-weather{background:rgba(255,255,255,.16)!important;border:1px solid rgba(255,255,255,.3)!important;color:#fff!important;border-radius:15px}
+#tourGuide .tour-weather strong{color:#fff!important}
+#tourGuide .tour-search{background:#fff!important;color:#182333!important;border:2px solid #e4e7ef!important;border-radius:17px!important;padding:17px!important;font-size:16px}
+#tourGuide .tour-grid{grid-template-columns:1fr!important;gap:18px!important;margin-top:18px}
+#tourGuide .tour-card{background:#fff!important;color:#111827!important;border:0!important;border-radius:25px!important;overflow:hidden!important;box-shadow:0 8px 24px rgba(18,37,76,.08)}
+#tourGuide .tour-card img{height:205px!important;object-fit:cover!important;background:#dce8ee!important}
+#tourGuide .tour-card-body{padding:20px 18px!important}
+#tourGuide .tour-card h4{font-size:22px!important;color:#111827!important;margin:12px 0 8px!important}
+#tourGuide .tour-card p{font-size:15px!important;line-height:1.8!important;color:#727b88!important;margin:8px 0 17px!important}
+#tourGuide .tour-badge{background:#e4f1ff!important;color:#3159a8!important;border:0!important;padding:7px 12px!important;font-size:12px!important;font-weight:700}
+#tourGuide .tour-card .tour-badge:nth-of-type(2){background:#e0f9e9!important;color:#18764b!important}
+#tourGuide .tour-actions .btn,#tourGuide .tour-toggle{background:linear-gradient(110deg,#10a9df,#4d3de0)!important;color:#fff!important;border:0!important;border-radius:17px!important;padding:16px 14px!important;font-size:15px!important;font-weight:800!important;box-shadow:none!important}
+#tourGuide .tour-actions .btn{width:100%}
+#tourGuide .tour-detail{background:#f4f7ff!important;border:1px solid #e1e7f3!important;color:#263247!important;border-radius:15px!important;font-size:14px!important}
+#tourGuide .tour-detail b{color:#284eaa!important}
+#tourGuide>p.note{color:#596579!important}
+@media(min-width:760px){#tourGuide .tour-grid{grid-template-columns:1fr 1fr!important}#tourGuide .tour-card img{height:190px!important}}
+
 </style>
 </head>
 <body>
@@ -44,7 +86,7 @@ nav{position:fixed;bottom:0;left:0;right:0;background:#061722ee;backdrop-filter:
 <div class="sectiontitle"><h3>আপনার স্মার্ট টুলস</h3><small>EXPLORE GEOfRIEND</small></div>
 <div class="grid">
 <a class="tile translator-link" href="#translator"><div class="emoji">🗣️</div><b>বাংলাদেশি Dialect Translator</b><small>৫ অঞ্চলের ভাষা ↔ প্রমিত বাংলা</small></a>
-<div class="tile"><div class="emoji">🗺️</div><b>Tour Guide</b><small>বাংলাদেশের দর্শনীয় স্থান</small></div>
+<a class="tile translator-link" href="#tourGuide"><div class="emoji">🗺️</div><b>Tour Guide</b><small>বাংলাদেশের দর্শনীয় স্থান ও ভ্রমণ সহায়িকা</small></a>
 <div class="tile"><div class="emoji">🌦️</div><b>Live Weather</b><small>আবহাওয়া ও সতর্কতা</small></div>
 <div class="tile"><div class="emoji">🛡️</div><b>Safety Center</b><small>জরুরি তথ্য ও নিরাপত্তা</small></div>
 <div class="tile"><div class="emoji">👥</div><b>Group Trip</b><small>অনুমতিসহ ভ্রমণ সঙ্গী</small></div>
@@ -74,6 +116,54 @@ nav{position:fixed;bottom:0;left:0;right:0;background:#061722ee;backdrop-filter:
  <div class="translator-status" id="translatorStatus">ডেটাসেট লোড হচ্ছে…</div>
  <p class="note">গুরুত্বপূর্ণ: এই ডেটাসেটে নোয়াখালী, সিলেটি, চট্টগ্রাম, রাজশাহী ও ময়মনসিংহ—এই ৫টি আঞ্চলিক রূপ আছে; ৬৪ জেলার পূর্ণাঙ্গ উপভাষা নেই। এটি শব্দ/বাক্যাংশভিত্তিক মিল, তাই প্রতিটি দীর্ঘ বাক্যের অর্থ বা ব্যাকরণ নিখুঁতভাবে অনুবাদ নাও হতে পারে।</p>
  <p class="note">তথ্যসূত্র: Rahman, Anika; Hasan Muna, Nafesha; Prity, Masuma Saba (2026), BD-Dialect, Mendeley Data V2, DOI: 10.17632/k769s4vk5z.2. লাইসেন্স: CC BY 4.0.</p>
+</section>
+
+
+<section class="panel" id="tourGuide">
+ <div class="sectiontitle"><h3>🗺️ GeoFriend Tour Guide</h3><small>TRAVEL DISCOVERY</small></div>
+ <div class="tour-hero">
+  <h3>যেখানে যাবেন, সেখানকার গাইড সঙ্গে নিন!</h3>
+  <p>দর্শনীয় স্থান, পরিচিতি, ভ্রমণ-পরামর্শ এবং আপনার বর্তমান অবস্থানের আবহাওয়ার তথ্য এক জায়গায়।</p>
+  <div id="tourLocation" class="tour-muted" style="margin-top:9px">📍 Tour Guide-এর জন্য লোকেশন নেওয়া হয়নি।</div>
+  <div class="tour-actions"><button class="btn btn-gold" id="tourGetLocation">📍 লোকেশন + আবহাওয়া</button><button class="btn btn-outline" id="tourOpenMap">ম্যাপে আমার অবস্থান</button></div>
+  <div class="tour-weather" id="tourWeather" aria-live="polite">🌦️ আবহাওয়া: লোকেশন নেওয়ার পর প্রকৃত আবহাওয়ার তথ্য দেখানো হবে।</div>
+ </div>
+ <input class="field tour-search" id="tourSearch" placeholder="🔍 কক্সবাজার, কুতুবদিয়া, সেন্টমার্টিন, সাজেক..." aria-label="দর্শনীয় স্থান খুঁজুন">
+ <div class="tour-grid" id="tourPlaces">
+  <article class="tour-card" data-search="কক্সবাজার cox's bazar cox bazar সমুদ্র সৈকত">
+   <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900" alt="সমুদ্র সৈকত" loading="lazy">
+   <div class="tour-card-body"><span class="tour-badge">🏖️ সমুদ্র সৈকত</span><h4>কক্সবাজার সমুদ্র সৈকত</h4><p>দীর্ঘ বালুকাময় সৈকত, সূর্যাস্ত এবং আশপাশের দর্শনীয় স্থান।</p>
+    <button class="btn btn-gold tour-toggle" data-target="tourCox">📖 বিস্তারিত গাইড</button>
+    <div class="tour-detail" id="tourCox"><b>কেন যাবেন?</b><br>সমুদ্রসৈকত, সূর্যাস্ত, লাবণী পয়েন্ট, হিমছড়ি ও ইনানী ঘুরে দেখতে পারেন।<br><br><b>সংক্ষিপ্ত ইতিহাস</b><br>কক্সবাজারের নাম ব্রিটিশ কর্মকর্তা ক্যাপ্টেন হিরাম কক্সের নামের সঙ্গে সম্পর্কিত। স্থানটির পুরোনো নাম হিসেবে পালংকীর উল্লেখ পাওয়া যায়।<br><br><b>ভ্রমণ পরামর্শ</b><br>সমুদ্রে নামার আগে লাইফগার্ডের নির্দেশনা মানুন। রাতে নির্জন সৈকতে একা যাবেন না। কেনাকাটার আগে দাম জেনে নিন।</div>
+    <div class="tour-actions"><button class="btn btn-outline" data-map="Cox's Bazar Sea Beach, Bangladesh">ম্যাপে দেখুন</button></div>
+   </div>
+  </article>
+  <article class="tour-card" data-search="কুতুবদিয়া kutubdia দ্বীপ বাতিঘর লবণ">
+   <img src="https://images.unsplash.com/photo-1439066615861-d1af89f2e7b4?w=900" alt="দ্বীপ ও জলাভূমির দৃশ্য" loading="lazy">
+   <div class="tour-card-body"><span class="tour-badge">🏝️ দ্বীপ</span><h4>কুতুবদিয়া দ্বীপ</h4><p>বাতিঘর, লবণ চাষ, শুঁটকি এবং উপকূলীয় জীবনযাত্রার জন্য পরিচিত।</p>
+    <button class="btn btn-gold tour-toggle" data-target="tourKutub">📖 বিস্তারিত গাইড</button>
+    <div class="tour-detail" id="tourKutub"><b>কেন যাবেন?</b><br>কুতুবদিয়ার বাতিঘর এলাকা, সমুদ্রতীর, লবণ মাঠ ও শুঁটকি উৎপাদন দেখতে পারেন।<br><br><b>ইতিহাস ও পরিচিতি</b><br>দ্বীপটির নামকরণ নিয়ে স্থানীয়ভাবে প্রচলিত ঐতিহাসিক বর্ণনা রয়েছে। বাতিঘরটি নৌযানকে দিকনির্দেশনায় সাহায্য করার জন্য গুরুত্বপূর্ণ ছিল। নির্দিষ্ট নির্মাণ-তারিখ বা নামের উৎস যাচাই করে নেওয়া ভালো।<br><br><b>ভ্রমণ পরামর্শ</b><br>নৌযাত্রার আগে ঘাট ও নৌযান চলাচলের সর্বশেষ খবর নিন। জোয়ার-ভাটা, আবহাওয়া এবং স্থানীয় নিরাপত্তা নির্দেশনা মেনে চলুন।</div>
+    <div class="tour-actions"><button class="btn btn-outline" data-map="Kutubdia Island, Cox's Bazar, Bangladesh">ম্যাপে দেখুন</button></div>
+   </div>
+  </article>
+  <article class="tour-card" data-search="সেন্টমার্টিন saint martin নারিকেল জিঞ্জিরা প্রবাল দ্বীপ">
+   <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?w=900" alt="নীল সমুদ্র ও দ্বীপ" loading="lazy">
+   <div class="tour-card-body"><span class="tour-badge">🐚 দ্বীপ</span><h4>সেন্টমার্টিন দ্বীপ</h4><p>প্রবালসমৃদ্ধ উপকূল, স্বচ্ছ পানি ও দ্বীপের প্রাকৃতিক পরিবেশ।</p>
+    <button class="btn btn-gold tour-toggle" data-target="tourSaint">📖 বিস্তারিত গাইড</button>
+    <div class="tour-detail" id="tourSaint"><b>কেন যাবেন?</b><br>দ্বীপের সৈকত, সামুদ্রিক পরিবেশ এবং ছেঁড়াদ্বীপের প্রাকৃতিক সৌন্দর্য দেখতে পারেন—যেখানে যাতায়াত অনুমোদিত ও নিরাপদ থাকে।<br><br><b>পরিচিতি</b><br>সেন্টমার্টিন বাংলাদেশের দক্ষিণের একটি প্রবালসমৃদ্ধ দ্বীপ। স্থানীয়ভাবে নারিকেল জিঞ্জিরা নামটিও পরিচিত।<br><br><b>ভ্রমণ পরামর্শ</b><br>জাহাজ চলাচল, পর্যটক প্রবেশ, রাতযাপন ও পরিবেশ সংরক্ষণসংক্রান্ত সরকারি নিয়ম আগে যাচাই করুন। সাগর উত্তাল হলে যাত্রা করবেন না। প্রবাল বা সামুদ্রিক প্রাণী সংগ্রহ করবেন না।</div>
+    <div class="tour-actions"><button class="btn btn-outline" data-map="Saint Martin's Island, Bangladesh">ম্যাপে দেখুন</button></div>
+   </div>
+  </article>
+  <article class="tour-card" data-search="সাজেক sajek রাঙ্গামাটি পাহাড় মেঘ">
+   <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900" alt="পাহাড়ি দৃশ্য" loading="lazy">
+   <div class="tour-card-body"><span class="tour-badge">⛰️ পাহাড়</span><h4>সাজেক ভ্যালি</h4><p>পাহাড়, মেঘ, রুইলুই পাড়া ও কংলাক এলাকার দৃশ্য।</p>
+    <button class="btn btn-gold tour-toggle" data-target="tourSajek">📖 বিস্তারিত গাইড</button>
+    <div class="tour-detail" id="tourSajek"><b>কেন যাবেন?</b><br>পাহাড়ি দৃশ্য, মেঘ, স্থানীয় সংস্কৃতি এবং রুইলুই পাড়া ঘুরে দেখতে পারেন।<br><br><b>অবস্থান</b><br>সাজেক রাঙামাটি জেলার বাঘাইছড়ি উপজেলায় অবস্থিত। এ অঞ্চলে বিভিন্ন পাহাড়ি জনগোষ্ঠীর বসবাস রয়েছে।<br><br><b>ভ্রমণ পরামর্শ</b><br>যাত্রার আগে রাস্তার অবস্থা ও স্থানীয় প্রশাসনের নির্দেশনা জেনে নিন। অনুমতি ছাড়া কারও ছবি তুলবেন না এবং স্থানীয় সংস্কৃতির প্রতি সম্মান দেখান।</div>
+    <div class="tour-actions"><button class="btn btn-outline" data-map="Sajek Valley, Rangamati, Bangladesh">ম্যাপে দেখুন</button></div>
+   </div>
+  </article>
+ </div>
+ <p class="note" style="margin-top:12px">নোট: এখানে কোনো যাচাইবিহীন অতিথিপরায়ণতা-রেটিং বা স্থির আবহাওয়ার তথ্য দেখানো হচ্ছে না। ছবি ইন্টারনেট থেকে লোড হয়; অফলাইনে ছবি নাও দেখা যেতে পারে।</p>
 </section>
 
 <section class="panel" id="contacts"><div class="sectiontitle"><h3>❤️ Emergency Contacts</h3><small>সর্বোচ্চ ৫ জন</small></div><p>জরুরি প্রয়োজনে কাদের সঙ্গে যোগাযোগ করবেন, তাদের তথ্য এখানে সংরক্ষণ করুন। এই প্রাথমিক সংস্করণে তথ্য শুধু এই ডিভাইসের ব্রাউজারে থাকবে।</p><input class="field" id="cName" placeholder="নাম"><input class="field" id="cPhone" type="tel" placeholder="মোবাইল নম্বর"><input class="field" id="cRelation" placeholder="সম্পর্ক (যেমন: মা, ভাই, বন্ধু)"><button class="btn btn-gold" id="addContact">+ Contact যোগ করুন</button><div id="contactList" style="display:grid;gap:7px;margin-top:12px"></div></section>
@@ -137,6 +227,29 @@ function loadProfile(){let p=JSON.parse(localStorage.getItem('gf_profile')||'{}'
 $('savePrivacy').addEventListener('click',()=>{let p={allowLocation:$('allowLocation').checked,confirmSms:$('confirmSms').checked,notifyWho:$('notifyWho').value};localStorage.setItem('gf_privacy',JSON.stringify(p));$('privacyStatus').textContent='Privacy Settings সংরক্ষিত হয়েছে।';addNotice('Privacy Settings পরিবর্তন করা হয়েছে।');});
 function loadPrivacy(){let p=JSON.parse(localStorage.getItem('gf_privacy')||'{}');$('allowLocation').checked=!!p.allowLocation;$('confirmSms').checked=p.confirmSms!==false;$('notifyWho').value=p.notifyWho||'all';}
 
+
+
+// GeoFriend Tour Guide interactions. Weather is fetched from Open-Meteo; no demo alerts.
+let tourCoords=null;
+const tourWeatherCodes={0:'পরিষ্কার আকাশ',1:'প্রায় পরিষ্কার',2:'আংশিক মেঘলা',3:'মেঘলা',45:'কুয়াশা',48:'ঘন কুয়াশা',51:'হালকা গুঁড়ি গুঁড়ি বৃষ্টি',53:'গুঁড়ি গুঁড়ি বৃষ্টি',55:'ঘন গুঁড়ি গুঁড়ি বৃষ্টি',61:'হালকা বৃষ্টি',63:'বৃষ্টি',65:'ভারী বৃষ্টি',71:'হালকা তুষারপাত',73:'তুষারপাত',75:'ভারী তুষারপাত',80:'বৃষ্টির ঝাপটা',81:'বৃষ্টির ঝাপটা',82:'ভারী বৃষ্টির ঝাপটা',95:'বজ্রঝড়'};
+$('tourSearch').addEventListener('input',()=>{const q=$('tourSearch').value.trim().toLocaleLowerCase();document.querySelectorAll('.tour-card').forEach(card=>{card.style.display=card.dataset.search.toLocaleLowerCase().includes(q)?'block':'none';});});
+document.querySelectorAll('.tour-toggle').forEach(btn=>btn.addEventListener('click',()=>{const panel=$(btn.dataset.target);const opening=!panel.classList.contains('active');document.querySelectorAll('.tour-detail').forEach(d=>d.classList.remove('active'));if(opening){panel.classList.add('active');panel.scrollIntoView({behavior:'smooth',block:'nearest'});}}));
+document.querySelectorAll('[data-map]').forEach(btn=>btn.addEventListener('click',()=>window.open('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(btn.dataset.map),'_blank','noopener')));
+$('tourOpenMap').addEventListener('click',()=>{if(!tourCoords){alert('আগে লোকেশন + আবহাওয়া বাটন চাপুন।');return;}window.open('https://www.google.com/maps/search/?api=1&query='+tourCoords.latitude+','+tourCoords.longitude,'_blank','noopener');});
+$('tourGetLocation').addEventListener('click',()=>{
+ const out=$('tourWeather');$('tourLocation').textContent='📍 আপনার অবস্থান খোঁজা হচ্ছে…';out.textContent='🌦️ প্রকৃত আবহাওয়ার তথ্য আনা হচ্ছে…';
+ if(!navigator.geolocation){$('tourLocation').textContent='এই ব্রাউজারে GPS সমর্থিত নয়।';out.textContent='আবহাওয়ার জন্য GPS প্রয়োজন।';return;}
+ navigator.geolocation.getCurrentPosition(async pos=>{
+  tourCoords={latitude:pos.coords.latitude,longitude:pos.coords.longitude};
+  $('tourLocation').textContent='📍 GPS পাওয়া গেছে: '+tourCoords.latitude.toFixed(4)+', '+tourCoords.longitude.toFixed(4);
+  try{
+   const url='https://api.open-meteo.com/v1/forecast?latitude='+tourCoords.latitude+'&longitude='+tourCoords.longitude+'&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m&timezone=auto';
+   const res=await fetch(url);if(!res.ok)throw new Error('Weather service unavailable');const data=await res.json();const c=data.current;if(!c)throw new Error('No current weather data');
+   const desc=tourWeatherCodes[c.weather_code]||'আবহাওয়ার অবস্থা পাওয়া গেছে';
+   out.innerHTML='<strong>🌦️ বর্তমান আবহাওয়া</strong><br>'+desc+' · তাপমাত্রা '+Math.round(c.temperature_2m)+'°C · অনুভূত '+Math.round(c.apparent_temperature)+'°C<br>বাতাস '+Math.round(c.wind_speed_10m)+' km/h · আর্দ্রতা '+Math.round(c.relative_humidity_2m)+'% · বৃষ্টিপাত '+c.precipitation+' mm<br><span class="tour-muted">তথ্য: Open-Meteo · '+(c.time||'সর্বশেষ উপলব্ধ সময়')+'</span>';
+  }catch(err){out.textContent='বর্তমান আবহাওয়ার তথ্য পাওয়া যায়নি। ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।';}
+ },err=>{$('tourLocation').textContent=({1:'লোকেশন অনুমতি দেওয়া হয়নি। ব্রাউজার সেটিংসে Location অনুমতি দিন।',2:'আপনার অবস্থান পাওয়া যাচ্ছে না।',3:'GPS অনুরোধের সময় শেষ হয়েছে।'})[err.code]||'লোকেশন পাওয়া যায়নি।';out.textContent='লোকেশন ছাড়া নির্দিষ্ট এলাকার আবহাওয়া দেখানো যাচ্ছে না।';},{enableHighAccuracy:true,timeout:20000,maximumAge:60000});
+});
 
 // BD-Dialect translator: loads the companion JSON file from the same folder.
 let dialectEntries=[];
